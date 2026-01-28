@@ -273,15 +273,14 @@ if (isset($_POST['submit'])) {
         <div class="container pb-3">
             <div class="row">
                 <div class="col-lg-3 col-md-6 mb-4 mt-4">
-                    <h5>Ladyhub Office</h5>
-                    <p class="ps-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dignissim erat ut
-                        laoreet
-                        pharetra....</p>
+                    <h5>FemAura Office</h5>
+                    <p class="ps-0">FemAura is a comprehensive wellness platform designed exclusively for women, blending holistic health, mental well-being, and personal growth.
+                    </p>
                     <div class="contact-info">
                         <ul class="list-unstyled p-0">
-                            <li><a href="#"><i class="fa fa-home me-3"></i> Jadavpur University , Kolkata</a></li>
-                            <li><a href="#"><i class="fa fa-phone me-3"></i>+91 8100522467</a></li>
-                            <li><a href="#"><i class="fa fa-envelope me-3"></i>ladyhub2022@gmail.com</a></li>
+                            <li><a href="#"><i class="fa fa-home me-3"></i> Sri Sairam Engineering College , Chennai</a></li>
+                            <li><a href="#"><i class="fa fa-phone me-3"></i>+91 8610031411</a></li>
+                            <li><a href="#"><i class="fa fa-envelope me-3"></i>femaura2024@gmail.com</a></li>
                         </ul>
                     </div>
                 </div>
@@ -330,7 +329,7 @@ if (isset($_POST['submit'])) {
             </div>
         </div>
         <div class="container-fluid copyright-section">
-            <p class="p-0">Copyright <a href="#">@Ladyhub</a>2022 All Rights Reserved</p>
+            <p class="p-0">Copyright <a href="#">@FemAura</a>2024 All Rights Reserved</p>
         </div>
     </section>
 </body>

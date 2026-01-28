@@ -53,7 +53,7 @@
               <a class="nav-link active" aria-current="page" href="Blog.php">Security</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="profile.php">Profile</a>
+              <a class="nav-link" href="sampleprofile.php">Profile</a>
             </li>
           
           </ul>

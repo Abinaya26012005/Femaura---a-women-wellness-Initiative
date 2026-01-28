@@ -10,12 +10,12 @@ class CreateDB
 
 
     //class constructor
-    public function__constuct(
-        $dbname="Newdb",
-        $tablename="Productdb",
-        $servername="localhost"
-        $username="root",
-        $password=""
+    public function __construct(
+        $dbname = "Newdb",
+        $tablename = "Productdb",
+        $servername = "localhost",
+        $username = "root",
+        $password = ""
     )
     {
         $this->dbname=$dbname;

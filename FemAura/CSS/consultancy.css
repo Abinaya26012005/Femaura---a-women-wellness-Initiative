@@ -276,9 +276,8 @@ p {
 }
 
 .container-security .card-security:hover .imgBx-security {
-    top: 0%;
+    top: 10%;
     transform: translateY(0%);
-
 }
 
 .container-security .card-security .imgBx-security img {
@@ -300,7 +299,7 @@ p {
 }
 
 .container-security .card-security:hover .contentBx-security {
-    height: 210px;
+    height: 170px;
 }
 
 .container-security .card-security .contentBx-security h2,
@@ -376,7 +375,7 @@ h3 {
     cursor: pointer;
 }
 
-.containe-securityr .card-security .contentBx-security .color-security span:nth-child(2) {
+.container-security .card-security .contentBx-security .color-security span:nth-child(2) {
     background: #9bdc28;
 }
 

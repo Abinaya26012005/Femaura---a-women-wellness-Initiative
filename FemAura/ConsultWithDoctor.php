@@ -70,7 +70,7 @@
                             <a class="nav-link" href="Blog.php">Security</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="profile.php">Profile</a>
+                            <a class="nav-link" href="sampleprofile.php">Profile</a>
                         </li>
                         <!-- <li class="nav-item">
                                     <a class="nav-link" href="#testimonial">Testimonial</a>
@@ -107,25 +107,25 @@
                     </div>
                     <br>
                     <!-- <a onclick="toLocation()" style="cursor: pointer;">Police Stations</a> -->
-                    <a href="https://demo.videowhisper.com/html5-videochat-php/" style="cursor: pointer;">Connect</a>
+                    <a class="connectbtn" href="https://demo.videowhisper.com/html5-videochat-php/" style="cursor: pointer;">Connect</a>
                 </div>
             </div>
         </div>
         <div class="container-security">
             <div class="card-security">
                 <div class="imgBx-security">
-                    <img src="doc1.webp">
+                    <img src="./images/doctorspic/Rk.jpg">
                 </div>
                 <div class="contentBx-security">
                     <br>
                     <h2>Dr Rakesh</h2>
-                    <h2>Counselor and Therapist</h2>
+                    <h2>Pyschology(M.S.) MBBS</h2>
                     <br>
                     <div class="size-security">
                         <!-- <button onclick="toLocation()" style="cursor: pointer;">Try It</button> -->
                     </div>
                     <br>
-                    <a href="https://demo.videowhisper.com/html5-videochat-php/" style="cursor: pointer;">Connect</a>
+                    <a class="connectbtn" href="https://demo.videowhisper.com/html5-videochat-php/" style="cursor: pointer;">Connect</a>
                 </div>
             </div>
         </div>
@@ -137,13 +137,13 @@
                 <div class="contentBx-security">
                     <br>
                     <h2>Dr Arun</h2>
-                    <h2>Pyschology(M.S.) MBBS</h2>
+                    <h2>Therapist</h2>
                     <br>
                     <div class="size-security">
                         <!-- <button onclick="toLocation()" style="cursor: pointer;">Try It</button> -->
                     </div>
                     <br>
-                    <a href="https://demo.videowhisper.com/html5-videochat-php/" style="cursor: pointer;">Connect</a>
+                    <a class="connectbtn" href="https://demo.videowhisper.com/html5-videochat-php/" style="cursor: pointer;">Connect</a>
                 </div>
             </div>
         </div>
